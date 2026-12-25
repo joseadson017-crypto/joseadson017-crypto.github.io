@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="J.Brito Tecnologia">
+  <rect x="2" y="2" width="60" height="60" rx="16" fill="#09090b" stroke="#27272a" stroke-width="2.5"/>
+  <rect x="46" y="13" width="6" height="6" rx="3" fill="#10b981"/>
+  <text x="30" y="42" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="26" font-weight="800" letter-spacing="-1" fill="#f4f4f5">JB</text>
+</svg>
