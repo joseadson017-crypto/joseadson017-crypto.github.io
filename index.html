@@ -3,38 +3,38 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>J.Brito Tecnologia | José Adson — Engenharia de Software e Soluções Digitais</title>
-  <meta name="description" content="J.Brito Tecnologia, fundada por José Adson. Desenvolvimento de plataformas SaaS, sistemas corporativos sob medida, automação inteligente e soluções como Gestor Flex e Reserva Lab.">
+  <title>J.Brito Tecnologia — José Adson | Engenharia de Software &amp; Plataformas SaaS</title>
+  <meta name="description" content="J.Brito Tecnologia, fundada por José Adson. Engenharia de software, plataformas SaaS, automação e soluções comerciais como Gestor Flex e Reserva Lab.">
   <meta name="author" content="José Adson — J.Brito Tecnologia">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://joseadson017-crypto.github.io/">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
 
   <meta property="og:type" content="website">
-  <meta property="og:title" content="J.Brito Tecnologia | José Adson — Soluções Digitais e Sistemas Web">
-  <meta property="og:description" content="Portfólio profissional de José Adson e plataforma institucional da J.Brito Tecnologia. Conheça o Gestor Flex e o Reserva Lab.">
+  <meta property="og:title" content="J.Brito Tecnologia — José Adson">
+  <meta property="og:description" content="Estúdio independente de engenharia de software e portfólio profissional de José Adson. Conheça o Gestor Flex e o Reserva Lab.">
   <meta property="og:url" content="https://joseadson017-crypto.github.io/">
   <meta property="og:locale" content="pt_BR">
 
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "Organization",
-        "name": "J.Brito Tecnologia",
-        "alternateName": "Área restrita de J.Brito",
-        "url": "https://joseadson017-crypto.github.io/",
-        "email": "joseadson017@gmail.com",
-        "founder": {
-          "@type": "Person",
-          "name": "José Adson",
-          "jobTitle": "Desenvolvedor Full-Stack e Fundador"
-        },
-        "areaServed": "BR"
-      }
-    ]
+    "@type": "Organization",
+    "name": "J.Brito Tecnologia",
+    "alternateName": "Área restrita de J.Brito",
+    "url": "https://joseadson017-crypto.github.io/",
+    "email": "joseadson017@gmail.com",
+    "founder": {
+      "@type": "Person",
+      "name": "José Adson",
+      "jobTitle": "Fundador & Desenvolvedor Full-Stack"
+    },
+    "areaServed": "BR"
   }
   </script>
 </head>
@@ -45,191 +45,415 @@
     <div class="container nav-wrap">
       <a class="brand" href="#inicio" aria-label="J.Brito Tecnologia - Página inicial">
         <span class="brand-mark" aria-hidden="true">JB</span>
-        <span class="brand-text">
-          <strong>J.Brito</strong> Tecnologia
-        </span>
+        <span class="brand-text"><strong>J.Brito</strong> <span>Tecnologia</span></span>
       </a>
 
-      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu-principal" aria-label="Abrir menu de navegação">
-        <span class="bar"></span>
-        <span class="bar"></span>
-        <span class="bar"></span>
-      </button>
+      <div class="header-controls">
+        <nav id="menu-principal" class="site-nav" aria-label="Navegação principal">
+          <a href="#projetos">Produtos</a>
+          <a href="#capacidades">Capacidades</a>
+          <a href="#curriculo">Currículo</a>
+          <a href="#contato" class="nav-cta">Contato</a>
+        </nav>
 
-      <nav id="menu-principal" class="site-nav" aria-label="Navegação principal">
-        <a href="#solucoes">Soluções</a>
-        <a href="#projetos">Projetos</a>
-        <a href="#sobre">Sobre &amp; Currículo</a>
-        <a href="#contato" class="nav-cta">Contato</a>
-      </nav>
+        <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Alternar tema claro e escuro" aria-pressed="false">
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3a7 7 0 0 0 9.79 9.79z"/>
+          </svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="5"/>
+            <line x1="12" y1="1" x2="12" y2="3"/>
+            <line x1="12" y1="21" x2="12" y2="23"/>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/>
+            <line x1="1" y1="12" x2="3" y2="12"/>
+            <line x1="21" y1="12" x2="23" y2="12"/>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/>
+          </svg>
+        </button>
+
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu-principal" aria-label="Abrir menu de navegação">
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </button>
+      </div>
     </div>
   </header>
 
   <main id="conteudo">
     <section id="inicio" class="hero">
-      <div class="container hero-grid">
-        <div class="hero-copy">
-          <p class="eyebrow">Engenharia de Software &amp; Plataformas SaaS</p>
-          <h1>Transformamos rotinas complexas em sistemas digitais seguros e escaláveis.</h1>
-          <p class="lead">
-            A <strong>J.Brito Tecnologia</strong>, liderada por <strong>José Adson</strong>, projeta e desenvolve plataformas web de alto desempenho, integrações corporativas e automações inteligentes para empresas que precisam de controle operacional real.
-          </p>
-          <div class="hero-actions">
-            <a href="#projetos" class="btn btn-primary">Ver Projetos em Destaque</a>
-            <a href="#contato" class="btn btn-ghost">Falar com José Adson</a>
+      <div class="container">
+        <div class="hero-inner">
+          <div class="status-badge">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            <span>Disponível para projetos &amp; oportunidades • BR / Remoto</span>
           </div>
-          <ul class="hero-metrics" aria-label="Destaques técnicos">
-            <li><strong>SaaS &amp; Multi-Tenant</strong><span>Arquitetura isolada e escalável</span></li>
-            <li><strong>Pagamentos &amp; APIs</strong><span>Checkout, webhooks e conciliação</span></li>
-            <li><strong>Foco em Produto</strong><span>Performance, UX e segurança</span></li>
-          </ul>
-        </div>
 
-        <aside class="hero-card" aria-label="Resumo Executivo">
-          <div class="card-badge">Perfil Executivo</div>
-          <h2>José Adson</h2>
-          <p class="role">Fundador &amp; Desenvolvedor Full-Stack</p>
-          <p class="bio">
-            Especialista na construção ponta a ponta de aplicações web modernas, desde a modelagem de negócios e experiência do usuário até infraestrutura, segurança e integração com meios de pagamento.
+          <h1>
+            Software sob medida.<br>
+            <span class="h1-muted">Construído para operar em escala.</span>
+          </h1>
+
+          <p class="hero-lead">
+            <strong>J.Brito Tecnologia</strong> é o estúdio de engenharia digital de <strong>José Adson</strong>. Projetamos plataformas web confiáveis, fluxos de gestão e sistemas de agendamento com foco em velocidade, segurança e simplicidade operacional.
           </p>
-          <dl class="quick-facts">
-            <div>
-              <dt>Atuação</dt>
-              <dd>Brasil (Remoto / Global)</dd>
-            </div>
-            <div>
-              <dt>Especialidades</dt>
-              <dd>Web Apps, APIs REST, SaaS, Automação</dd>
-            </div>
-            <div>
-              <dt>Contato direto</dt>
-              <dd><a href="mailto:joseadson017@gmail.com">joseadson017@gmail.com</a></dd>
-            </div>
-          </dl>
-        </aside>
-      </div>
-    </section>
 
-    <section id="solucoes" class="section section-alt">
-      <div class="container">
-        <header class="section-head">
-          <p class="eyebrow">Serviços &amp; Capacidades</p>
-          <h2>Soluções digitais sob medida para o seu negócio</h2>
-          <p>Do planejamento técnico à operação em produção com foco em confiabilidade, usabilidade e resultado comercial.</p>
-        </header>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#projetos">Explorar Produtos</a>
+            <a class="btn btn-secondary" href="mailto:joseadson017@gmail.com?subject=Contato%20-%20J.Brito%20Tecnologia">Falar no E-mail</a>
+            <button id="print-cv-btn" class="btn btn-ghost" type="button">Imprimir Resumo CV</button>
+          </div>
+        </div>
 
-        <div class="cards-grid three">
-          <article class="card">
-            <div class="icon-box" aria-hidden="true">01</div>
-            <h3>Plataformas Web &amp; SaaS</h3>
-            <p>Desenvolvimento completo de sistemas corporativos responsivos, portais por perfil de acesso e painéis gerenciais prontos para escalar.</p>
-          </article>
-
-          <article class="card">
-            <div class="icon-box" aria-hidden="true">02</div>
-            <h3>Integrações &amp; Pagamentos</h3>
-            <p>Conexão segura com gateways de pagamento, assinaturas recorrentes, webhooks validados e automação de rotinas financeiras.</p>
-          </article>
-
-          <article class="card">
-            <div class="icon-box" aria-hidden="true">03</div>
-            <h3>Arquitetura, QA &amp; Segurança</h3>
-            <p>Boas práticas de proteção de dados (LGPD), controle de permissões, testes automatizados e otimização contínua de desempenho.</p>
-          </article>
+        <div class="metrics-bar" aria-label="Indicadores de atuação">
+          <div class="metric-item">
+            <span class="metric-val">02 Produtos</span>
+            <span class="metric-label">Gestor Flex &amp; Reserva Lab</span>
+          </div>
+          <div class="metric-item">
+            <span class="metric-val">Full-Stack</span>
+            <span class="metric-label">Interface, APIs &amp; Dados</span>
+          </div>
+          <div class="metric-item">
+            <span class="metric-val">Multi-Tenant</span>
+            <span class="metric-label">Acesso isolado por cliente</span>
+          </div>
+          <div class="metric-item">
+            <span class="metric-val">Stripe / LGPD</span>
+            <span class="metric-label">Cobrança e conformidade</span>
+          </div>
         </div>
       </div>
     </section>
 
-    <section id="projetos" class="section">
+    <section id="projetos" class="section section-elevated">
       <div class="container">
-        <header class="section-head">
-          <p class="eyebrow">Portfólio Selecionado</p>
-          <h2>Produtos e plataformas desenvolvidas</h2>
-          <p>Projetos próprios desenhados para resolver gargalos operacionais reais com simplicidade para quem usa.</p>
+        <header class="section-head reveal">
+          <div class="section-head-copy">
+            <p class="kicker">Vitrine Interativa</p>
+            <h2>Produtos da J.Brito Tecnologia</h2>
+            <p class="section-desc">Alterne entre as soluções abaixo e interaja com as demonstrações visuais.</p>
+          </div>
+
+          <div class="showcase-tabs no-print" role="tablist" aria-label="Selecionar produto">
+            <button class="showcase-tab" type="button" role="tab" id="tab-gestorflex" tabindex="0" aria-selected="true" aria-controls="panel-gestorflex" data-product="gestorflex">
+              <span class="tab-dot" aria-hidden="true"></span>
+              Gestor Flex
+            </button>
+            <button class="showcase-tab" type="button" role="tab" id="tab-reservalab" tabindex="-1" aria-selected="false" aria-controls="panel-reservalab" data-product="reservalab">
+              <span class="tab-dot" aria-hidden="true"></span>
+              Reserva Lab
+            </button>
+          </div>
         </header>
 
-        <div class="cards-grid two">
-          <article class="project-card">
-            <div class="project-top">
-              <span class="tag">Gestão Empresarial</span>
-              <span class="status-pill">Em operação</span>
+        <div class="app-window reveal">
+          <div class="window-chrome">
+            <div class="window-dots" aria-hidden="true">
+              <span></span><span></span><span></span>
             </div>
-            <h3>Gestor Flex</h3>
+            <div id="window-url" class="window-address">app.jbrito-tecnologia / gestor-flex</div>
+            <div class="window-badge">Demonstração Visual</div>
+          </div>
+
+          <!-- Painel Gestor Flex -->
+          <div id="panel-gestorflex" class="product-panel" role="tabpanel" aria-labelledby="tab-gestorflex">
+            <div class="product-grid">
+              <div class="product-copy">
+                <div>
+                  <div class="product-tag-row">
+                    <span class="pill pill-emerald">Em operação</span>
+                    <span class="pill">Gestão Empresarial</span>
+                  </div>
+                  <h3>Gestor Flex</h3>
+                  <p class="product-summary">
+                    Plataforma comercial de gestão empresarial e operacional projetada para centralizar rotinas, controle de processos e produtividade com segurança e escala.
+                  </p>
+                  <ul class="feature-list">
+                    <li><span class="feature-check" aria-hidden="true">✓</span> Ambientes isolados e portais por perfil de uso</li>
+                    <li><span class="feature-check" aria-hidden="true">✓</span> Rotinas organizadas com visão gerencial clara</li>
+                    <li><span class="feature-check" aria-hidden="true">✓</span> Fluxos comerciais prontos para operação contínua</li>
+                  </ul>
+                </div>
+                <div class="product-foot">
+                  <span>J.Brito Tecnologia • Produto Próprio</span>
+                  <span>SaaS / Web</span>
+                </div>
+              </div>
+
+              <div class="mockup-stage">
+                <div class="mockup-toolbar">
+                  <div class="mockup-subtabs" role="tablist" aria-label="Visualização do Gestor Flex">
+                    <button id="subtab-gf-overview" class="mockup-subtab" type="button" role="tab" tabindex="0" aria-selected="true" data-gf-view="overview" aria-controls="gf-overview">Visão Geral</button>
+                    <button id="subtab-gf-routines" class="mockup-subtab" type="button" role="tab" tabindex="-1" aria-selected="false" data-gf-view="routines" aria-controls="gf-routines">Rotinas</button>
+                  </div>
+                  <span class="demo-label">Dados ilustrativos</span>
+                </div>
+
+                <div class="mockup-kpis">
+                  <div class="kpi-card">
+                    <span class="kpi-title">Fluxos ativos</span>
+                    <span class="kpi-num">14</span>
+                    <span class="kpi-trend">Em operação</span>
+                  </div>
+                  <div class="kpi-card">
+                    <span class="kpi-title">Concluídas hoje</span>
+                    <span class="kpi-num">92%</span>
+                    <span class="kpi-trend">Meta atingida</span>
+                  </div>
+                  <div class="kpi-card">
+                    <span class="kpi-title">Disponibilidade</span>
+                    <span class="kpi-num">99.9%</span>
+                    <span class="kpi-trend">Monitorado</span>
+                  </div>
+                </div>
+
+                <div id="gf-overview" class="mockup-panel" role="tabpanel" aria-labelledby="subtab-gf-overview">
+                  <div class="chart-head">
+                    <span>Evolução semanal de entregas</span>
+                    <span class="mono">Últimos 7 dias</span>
+                  </div>
+                  <div class="mini-bars" aria-hidden="true">
+                    <span style="height:46%"></span>
+                    <span style="height:68%"></span>
+                    <span style="height:58%"></span>
+                    <span style="height:82%"></span>
+                    <span style="height:74%"></span>
+                    <span style="height:94%"></span>
+                    <span style="height:86%"></span>
+                  </div>
+                  <div class="mini-bar-labels" aria-hidden="true">
+                    <span>S</span><span>T</span><span>Q</span><span>Q</span><span>S</span><span>S</span><span>D</span>
+                  </div>
+                </div>
+
+                <div id="gf-routines" class="mockup-panel" role="tabpanel" aria-labelledby="subtab-gf-routines" hidden>
+                  <div class="routine-list">
+                    <div class="routine-row">
+                      <strong>Fechamento operacional diário</strong>
+                      <span class="routine-status ok">Concluído</span>
+                    </div>
+                    <div class="routine-row">
+                      <strong>Validação de acessos por equipe</strong>
+                      <span class="routine-status ok">Ativo</span>
+                    </div>
+                    <div class="routine-row">
+                      <strong>Revisão de indicadores semanais</strong>
+                      <span class="routine-status pending">Em andamento</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Painel Reserva Lab -->
+          <div id="panel-reservalab" class="product-panel" role="tabpanel" aria-labelledby="tab-reservalab" hidden>
+            <div class="product-grid">
+              <div class="product-copy">
+                <div>
+                  <div class="product-tag-row">
+                    <span class="pill pill-indigo">Produto Digital</span>
+                    <span class="pill">Agendamento</span>
+                  </div>
+                  <h3>Reserva Lab</h3>
+                  <p class="product-summary">
+                    Sistema inteligente de agendamento e gestão de reservas de espaços e laboratórios, com controle de disponibilidade, prevenção de conflitos e fluxo ágil para equipes.
+                  </p>
+                  <ul class="feature-list">
+                    <li><span class="feature-check indigo" aria-hidden="true">✓</span> Bloqueio automático contra choques de horário</li>
+                    <li><span class="feature-check indigo" aria-hidden="true">✓</span> Visualização rápida de espaços livres e ocupados</li>
+                    <li><span class="feature-check indigo" aria-hidden="true">✓</span> Fluxo simplificado para gestores e usuários</li>
+                  </ul>
+                </div>
+                <div class="product-foot">
+                  <span>J.Brito Tecnologia • Produto Próprio</span>
+                  <span>Web / Mobile</span>
+                </div>
+              </div>
+
+              <div class="mockup-stage">
+                <div class="mockup-toolbar">
+                  <span class="mono" style="font-size:0.82rem;color:var(--text);">Grade interativa — clique em um horário livre</span>
+                  <span class="demo-label">Dados ilustrativos</span>
+                </div>
+
+                <div class="mockup-panel">
+                  <div class="schedule-grid">
+                    <button class="slot-btn" type="button" data-slot="08:00 – 09:30 • Sala A">
+                      <span>
+                        <span class="slot-time">08:00 – 09:30</span>
+                        <span class="slot-room">Sala A • Espaço Principal</span>
+                      </span>
+                      <span class="slot-state">Disponível</span>
+                    </button>
+                    <button class="slot-btn" type="button" disabled>
+                      <span>
+                        <span class="slot-time">09:30 – 11:00</span>
+                        <span class="slot-room">Lab 02 • Equipado</span>
+                      </span>
+                      <span class="slot-state">Ocupado</span>
+                    </button>
+                    <button class="slot-btn" type="button" data-slot="14:00 – 15:30 • Lab 01">
+                      <span>
+                        <span class="slot-time">14:00 – 15:30</span>
+                        <span class="slot-room">Lab 01 • Bancadas</span>
+                      </span>
+                      <span class="slot-state">Disponível</span>
+                    </button>
+                    <button class="slot-btn" type="button" data-slot="16:00 – 17:30 • Sala B">
+                      <span>
+                        <span class="slot-time">16:00 – 17:30</span>
+                        <span class="slot-room">Sala B • Reuniões</span>
+                      </span>
+                      <span class="slot-state">Disponível</span>
+                    </button>
+                  </div>
+                  <div id="slot-feedback" class="slot-feedback" role="status" aria-live="polite">
+                    Selecione um horário livre para simular a reserva sem conflito.
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="capacidades" class="section">
+      <div class="container">
+        <header class="section-head reveal">
+          <div class="section-head-copy">
+            <p class="kicker">Bento • Perfil &amp; Engenharia</p>
+            <h2>Design, código e operação no mesmo lugar</h2>
+          </div>
+        </header>
+
+        <div class="bento-grid">
+          <article class="bento-card col-7 reveal">
+            <div class="profile-head">
+              <div class="profile-id">
+                <h3>José Adson</h3>
+                <span class="profile-role">Fundador &amp; Desenvolvedor Full-Stack</span>
+              </div>
+              <div class="clock-widget" aria-label="Horário local em Brasília">
+                <span>BRASÍLIA (BRT)</span>
+                <strong id="local-clock">--:--</strong>
+              </div>
+            </div>
             <p>
-              Plataforma comercial de gestão empresarial e operacional projetada para centralizar rotinas, controle de processos e produtividade com segurança e escala.
+              Construo produtos digitais completos — da interface responsiva e acessível à modelagem de dados, regras de negócio, integrações de pagamento e segurança. Meu foco é entregar sistemas enxutos, fáceis de manter e prontos para uso real.
             </p>
-            <ul class="pill-list" aria-label="Pilares do Gestor Flex">
-              <li>Controle Operacional</li>
-              <li>Portal de Gestão</li>
-              <li>Alta Disponibilidade</li>
+          </article>
+
+          <article class="bento-card col-5 reveal">
+            <div class="bento-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M3 9h18M9 21V9"/></svg>
+            </div>
+            <h3>Plataformas SaaS</h3>
+            <p>Portais separados por perfil, arquitetura multi-tenant e experiência fluida em celular e desktop para operações comerciais.</p>
+          </article>
+
+          <article class="bento-card col-4 reveal">
+            <div class="bento-icon indigo" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="2"/><line x1="2" y1="10" x2="22" y2="10"/></svg>
+            </div>
+            <h3>Pagamentos &amp; APIs</h3>
+            <p>Integração com gateways como Stripe, assinaturas recorrentes, webhooks validados e conciliação segura.</p>
+          </article>
+
+          <article class="bento-card col-4 reveal">
+            <div class="bento-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            </div>
+            <h3>Segurança &amp; LGPD</h3>
+            <p>Controle estrito de permissões (RBAC), proteção de dados pessoais, backups criptografados e boas práticas de conformidade.</p>
+          </article>
+
+          <article class="bento-card col-4 reveal">
+            <div class="bento-icon indigo" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+            </div>
+            <h3>Competências Técnicas</h3>
+            <ul class="stack-tags">
+              <li>HTML5 / CSS3</li>
+              <li>JavaScript / TS</li>
+              <li>APIs REST</li>
+              <li>SQL &amp; Modelagem</li>
+              <li>Git / Automação</li>
+              <li>WCAG AA</li>
             </ul>
           </article>
 
-          <article class="project-card">
-            <div class="project-top">
-              <span class="tag">Agendamento Inteligente</span>
-              <span class="status-pill">Produto Digital</span>
+          <article id="curriculo" class="bento-card col-12 reveal">
+            <div class="profile-head">
+              <div>
+                <p class="kicker" style="margin-bottom:4px;">Resumo para Currículo</p>
+                <h3>Trajetória &amp; Entregas em Destaque</h3>
+              </div>
+              <button class="btn btn-secondary no-print" type="button" data-print-trigger="true">Baixar / Imprimir PDF</button>
             </div>
-            <h3>Reserva Lab</h3>
-            <p>
-              Sistema inteligente de agendamento e gestão de reservas de espaços e laboratórios, com controle de disponibilidade, prevenção de conflitos e fluxo ágil para equipes.
-            </p>
-            <ul class="pill-list" aria-label="Pilares do Reserva Lab">
-              <li>Gestão de Disponibilidade</li>
-              <li>Zero Conflitos de Horário</li>
-              <li>Experiência Ágil</li>
-            </ul>
+
+            <div class="cv-timeline">
+              <div class="cv-item">
+                <span class="cv-meta">J.Brito Tecnologia • Fundador &amp; Full-Stack</span>
+                <strong>Gestor Flex — Plataforma de Gestão Empresarial</strong>
+                <p>Concepção, desenvolvimento e evolução contínua de solução comercial voltada à produtividade, controle operacional e escalabilidade.</p>
+              </div>
+              <div class="cv-item">
+                <span class="cv-meta">J.Brito Tecnologia • Produto Digital</span>
+                <strong>Reserva Lab — Gestão de Reservas e Espaços</strong>
+                <p>Construção de sistema web focado em agendamento confiável, prevenção de conflitos de horário e fluxo simples para equipes.</p>
+              </div>
+              <div class="cv-item">
+                <span class="cv-meta">Engenharia Aplicada • Automação &amp; Qualidade</span>
+                <strong>Integrações, Fluxos com IA e Validação Automatizada</strong>
+                <p>Desenho de processos de revisão independente, acessibilidade WCAG, testes de regressão e automações voltadas à economia operacional.</p>
+              </div>
+            </div>
           </article>
         </div>
       </div>
     </section>
 
-    <section id="sobre" class="section section-alt">
-      <div class="container about-grid">
-        <div>
-          <p class="eyebrow">Sobre &amp; Currículo</p>
-          <h2>Compromisso com entrega limpa, segura e orientada a negócio</h2>
-          <p>
-            Sou <strong>José Adson</strong>, fundador da <strong>J.Brito Tecnologia</strong>. Meu trabalho une visão de produto e engenharia de software prática para tirar sistemas do papel com qualidade profissional — cuidando desde a interface até a confiabilidade dos dados e das integrações.
-          </p>
-          <p>
-            Atuo no desenvolvimento de aplicações web modernas, modelagem de bancos de dados, automação de fluxos com IA e integração de pagamentos digitais para projetos próprios e clientes.
-          </p>
-        </div>
+    <section id="contato" class="section section-elevated">
+      <div class="container">
+        <div class="contact-panel reveal">
+          <div>
+            <p class="kicker">Contato Direto</p>
+            <h2>Pronto para construir algo sólido?</h2>
+            <p class="section-desc">
+              Aberto a oportunidades profissionais, projetos sob medida, parcerias comerciais e atendimento dos produtos da J.Brito Tecnologia.
+            </p>
+            <div class="contact-actions no-print">
+              <a class="btn btn-primary" href="mailto:joseadson017@gmail.com?subject=Contato%20-%20J.Brito%20Tecnologia">Enviar E-mail</a>
+              <button id="copy-email-btn" class="btn btn-secondary" type="button" data-email="joseadson017@gmail.com">Copiar E-mail</button>
+              <a class="btn btn-ghost" href="https://github.com/joseadson017-crypto" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+            </div>
+            <p id="copy-feedback" class="copy-feedback" role="status" aria-live="polite"></p>
+          </div>
 
-        <div class="stack-panel">
-          <h3>Competências Principais</h3>
-          <ul class="competency-list">
-            <li><strong>Frontend &amp; UI/UX:</strong> HTML5 semântico, CSS responsivo, JavaScript/TypeScript e acessibilidade (WCAG).</li>
-            <li><strong>Backend &amp; Dados:</strong> APIs RESTful, modelagem relacional, controle de acesso (RBAC) e integrações seguras.</li>
-            <li><strong>Operação &amp; Qualidade:</strong> Git, automação de testes, observabilidade, backups criptografados e boas práticas LGPD.</li>
-          </ul>
+          <div class="contact-meta-card">
+            <div class="meta-row">
+              <span>Organização</span>
+              <strong>J.Brito Tecnologia (Área restrita de J.Brito)</strong>
+            </div>
+            <div class="meta-row">
+              <span>Responsável</span>
+              <strong>José Adson</strong>
+            </div>
+            <div class="meta-row">
+              <span>E-mail Oficial</span>
+              <a href="mailto:joseadson017@gmail.com">joseadson017@gmail.com</a>
+            </div>
+            <div class="meta-row">
+              <span>Região &amp; Moeda</span>
+              <strong>Brasil • BRL</strong>
+            </div>
+          </div>
         </div>
-      </div>
-    </section>
-
-    <section id="contato" class="section">
-      <div class="container contact-box">
-        <div>
-          <p class="eyebrow">Contato Comercial &amp; Recrutamento</p>
-          <h2>Vamos conversar sobre o seu próximo projeto ou oportunidade</h2>
-          <p>
-            Atendimento direto para parcerias, contratação profissional, demonstrações dos sistemas e suporte comercial.
-          </p>
-        </div>
-
-        <div class="contact-actions">
-          <a class="btn btn-primary" href="mailto:joseadson017@gmail.com?subject=Contato%20-%20J.Brito%20Tecnologia">
-            Enviar E-mail
-          </a>
-          <button id="copy-email-btn" class="btn btn-ghost" type="button" data-email="joseadson017@gmail.com">
-            Copiar E-mail
-          </button>
-          <a class="btn btn-ghost" href="https://github.com/joseadson017-crypto" target="_blank" rel="noopener noreferrer">
-            GitHub
-          </a>
-        </div>
-        <p id="copy-feedback" class="copy-feedback" role="status" aria-live="polite"></p>
       </div>
     </section>
   </main>
@@ -237,8 +461,7 @@
   <footer class="site-footer">
     <div class="container footer-grid">
       <div>
-        <strong>J.Brito Tecnologia</strong> — José Adson<br>
-        <span>Operação comercial e área restrita de J.Brito • Brasil (BRL)</span>
+        <strong>J.Brito Tecnologia</strong> — José Adson • Operação comercial e área restrita de J.Brito
       </div>
       <div class="footer-links">
         <a href="termos.html">Termos de Uso</a>
