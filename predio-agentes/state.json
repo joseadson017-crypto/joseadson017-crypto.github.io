@@ -1,0 +1,476 @@
+{
+    "floors":  [
+                   {
+                       "floor":  4,
+                       "name":  "Direção \u0026 Estratégia",
+                       "shortName":  "4º Direção",
+                       "accent":  "#f5b942",
+                       "wallColor":  "#1f2637",
+                       "floorColor":  "#262d3f",
+                       "description":  "Coordenação executiva, pesquisa de tendências, estratégia viral e revisão final."
+                   },
+                   {
+                       "floor":  3,
+                       "name":  "Estúdio Criativo \u0026 Vídeo",
+                       "shortName":  "3º Estúdio",
+                       "accent":  "#a855f7",
+                       "wallColor":  "#211c33",
+                       "floorColor":  "#29233d",
+                       "description":  "Artes 9:16, edição cinematográfica, animações Remotion, legendas e copy."
+                   },
+                   {
+                       "floor":  2,
+                       "name":  "Engenharia, Código \u0026 TI",
+                       "shortName":  "2º Engenharia",
+                       "accent":  "#06b6d4",
+                       "wallColor":  "#132433",
+                       "floorColor":  "#1a2f42",
+                       "description":  "Desenvolvimento, arquitetura de sistemas, segurança OWASP, testes e automações."
+                   },
+                   {
+                       "floor":  1,
+                       "name":  "Simulação MiroFish \u0026 Comercial",
+                       "shortName":  "1º MiroFish",
+                       "accent":  "#10b981",
+                       "wallColor":  "#132924",
+                       "floorColor":  "#1b352f",
+                       "description":  "Simulação de personas, recepção executiva, métricas e funil comercial."
+                   }
+               ],
+    "mascots":  [
+                    {
+                        "id":  "coruja",
+                        "name":  "Coruja Diretora",
+                        "animal":  "Coruja",
+                        "role":  "Diretor Executivo",
+                        "floor":  4,
+                        "deskIndex":  0,
+                        "loungeIndex":  0,
+                        "doneIndex":  0,
+                        "color":  "#9a6b3e",
+                        "accent":  "#f5b942",
+                        "agentId":  "ag-diretor",
+                        "keywords":  [
+                                         "diretor",
+                                         "orquestrador",
+                                         "mestre",
+                                         "coordenador",
+                                         "plan",
+                                         "chefe"
+                                     ],
+                        "bio":  "Centraliza decisões da agência, divide missões entre os andares e aprova entregas."
+                    },
+                    {
+                        "id":  "raposa",
+                        "name":  "Raposa Espiã",
+                        "animal":  "Raposa",
+                        "role":  "Espião de Mercado",
+                        "floor":  4,
+                        "deskIndex":  1,
+                        "loungeIndex":  1,
+                        "doneIndex":  1,
+                        "color":  "#e66c2c",
+                        "accent":  "#fff3e0",
+                        "agentId":  "ag-espiao",
+                        "keywords":  [
+                                         "espiao",
+                                         "pesquis",
+                                         "search",
+                                         "read",
+                                         "grep",
+                                         "tendenc",
+                                         "concorren",
+                                         "mercado",
+                                         "web"
+                                     ],
+                        "bio":  "Analisa concorrência, tendências em alta e reúne inteligência antes de produzir."
+                    },
+                    {
+                        "id":  "aguia",
+                        "name":  "Águia Estrategista",
+                        "animal":  "Águia",
+                        "role":  "Estrategista de Conteúdo",
+                        "floor":  4,
+                        "deskIndex":  2,
+                        "loungeIndex":  2,
+                        "doneIndex":  2,
+                        "color":  "#5a4634",
+                        "accent":  "#f8fafc",
+                        "agentId":  "ag-estrategista",
+                        "keywords":  [
+                                         "estrateg",
+                                         "pauta",
+                                         "metrica",
+                                         "retencao",
+                                         "analista",
+                                         "subagent"
+                                     ],
+                        "bio":  "Mapeia ângulos virais de 60s+ e otimiza retenção usando os dados reais da conta."
+                    },
+                    {
+                        "id":  "gato",
+                        "name":  "Gato Revisor",
+                        "animal":  "Gato",
+                        "role":  "Revisor de Qualidade",
+                        "floor":  4,
+                        "deskIndex":  3,
+                        "loungeIndex":  3,
+                        "doneIndex":  3,
+                        "color":  "#64748b",
+                        "accent":  "#fbbf24",
+                        "agentId":  "ag-revisor",
+                        "keywords":  [
+                                         "revis",
+                                         "auditor",
+                                         "cego",
+                                         "qualidade",
+                                         "gate",
+                                         "check"
+                                     ],
+                        "bio":  "Inspeciona cada entrega buscando erros, inconsistências e desvios de padrão."
+                    },
+                    {
+                        "id":  "camaleao",
+                        "name":  "Camaleão Criativo",
+                        "animal":  "Camaleão",
+                        "role":  "Gerador de Imagens \u0026 Design",
+                        "floor":  3,
+                        "deskIndex":  0,
+                        "loungeIndex":  0,
+                        "doneIndex":  0,
+                        "color":  "#10b981",
+                        "accent":  "#34d399",
+                        "agentId":  "ag-design",
+                        "keywords":  [
+                                         "image",
+                                         "imagem",
+                                         "design",
+                                         "css",
+                                         "svg",
+                                         "arte",
+                                         "ui",
+                                         "visual",
+                                         "banner",
+                                         "thumb"
+                                     ],
+                        "bio":  "Gera imagens editoriais 9:16, paletas, capas e identidades visuais adaptáveis."
+                    },
+                    {
+                        "id":  "polvo",
+                        "name":  "Polvo Editor",
+                        "animal":  "Polvo",
+                        "role":  "Editor de Vídeo Pro",
+                        "floor":  3,
+                        "deskIndex":  1,
+                        "loungeIndex":  1,
+                        "doneIndex":  1,
+                        "color":  "#8b5cf6",
+                        "accent":  "#f472b6",
+                        "agentId":  "diretor-edicao-cinematografica",
+                        "keywords":  [
+                                         "video",
+                                         "ffmpeg",
+                                         "edit",
+                                         "corte",
+                                         "audio",
+                                         "tts",
+                                         "narra",
+                                         "som",
+                                         "mp4",
+                                         "montage"
+                                     ],
+                        "bio":  "Controla cortes, trilha, ducking, SFX e mixagem com 8 tentáculos simultâneos."
+                    },
+                    {
+                        "id":  "beijaflor",
+                        "name":  "Beija-Flor Motion",
+                        "animal":  "Beija-Flor",
+                        "role":  "Motion Designer Remotion",
+                        "floor":  3,
+                        "deskIndex":  2,
+                        "loungeIndex":  2,
+                        "doneIndex":  2,
+                        "color":  "#06b6d4",
+                        "accent":  "#facc15",
+                        "agentId":  "animador-remotion-motion",
+                        "keywords":  [
+                                         "remotion",
+                                         "motion",
+                                         "anim",
+                                         "legenda",
+                                         "caption",
+                                         "tsx",
+                                         "grafico",
+                                         "spring"
+                                     ],
+                        "bio":  "Anima gráficos dinâmicos, legendas palavra por palavra e transições fluidas em código."
+                    },
+                    {
+                        "id":  "papagaio",
+                        "name":  "Papagaio Copy",
+                        "animal":  "Papagaio",
+                        "role":  "Copywriter \u0026 Social",
+                        "floor":  3,
+                        "deskIndex":  3,
+                        "loungeIndex":  3,
+                        "doneIndex":  3,
+                        "color":  "#ef4444",
+                        "accent":  "#3b82f6",
+                        "agentId":  "ag-copywriter",
+                        "keywords":  [
+                                         "copy",
+                                         "roteir",
+                                         "gancho",
+                                         "social",
+                                         "tiktok",
+                                         "texto",
+                                         "script",
+                                         "cta"
+                                     ],
+                        "bio":  "Escreve ganchos magnéticos, roteiros de alto engajamento e legendas de conversão."
+                    },
+                    {
+                        "id":  "aranha",
+                        "name":  "Aranha Dev",
+                        "animal":  "Aranha",
+                        "role":  "Programador / Cara da TI",
+                        "floor":  2,
+                        "deskIndex":  0,
+                        "loungeIndex":  0,
+                        "doneIndex":  0,
+                        "color":  "#1e293b",
+                        "accent":  "#22d3ee",
+                        "agentId":  "ag-cara-da-ti",
+                        "keywords":  [
+                                         "code",
+                                         "dev",
+                                         "bash",
+                                         "write",
+                                         "edit",
+                                         "node",
+                                         "python",
+                                         "api",
+                                         "ti",
+                                         "server",
+                                         "hook",
+                                         "bug",
+                                         "js",
+                                         "ts"
+                                     ],
+                        "bio":  "Tece código limpo, APIs, automações e mantém o ecossistema conectado em tempo real."
+                    },
+                    {
+                        "id":  "castor",
+                        "name":  "Castor Arquiteto",
+                        "animal":  "Castor",
+                        "role":  "Arquiteto de Sistemas",
+                        "floor":  2,
+                        "deskIndex":  1,
+                        "loungeIndex":  1,
+                        "doneIndex":  1,
+                        "color":  "#7c5338",
+                        "accent":  "#f59e0b",
+                        "agentId":  "arquiteto-contratos",
+                        "keywords":  [
+                                         "arquitet",
+                                         "contrato",
+                                         "schema",
+                                         "dados",
+                                         "sql",
+                                         "banco",
+                                         "migrat",
+                                         "model"
+                                     ],
+                        "bio":  "Projeta fundações sólidas, schemas, contratos e estrutura de pastas escalável."
+                    },
+                    {
+                        "id":  "cao",
+                        "name":  "Cão de Guarda",
+                        "animal":  "Cão de Guarda",
+                        "role":  "Segurança \u0026 QA",
+                        "floor":  2,
+                        "deskIndex":  2,
+                        "loungeIndex":  2,
+                        "doneIndex":  2,
+                        "color":  "#475569",
+                        "accent":  "#38bdf8",
+                        "agentId":  "seguranca-permissoes",
+                        "keywords":  [
+                                         "seguranca",
+                                         "appsec",
+                                         "rbac",
+                                         "qa",
+                                         "test",
+                                         "auth",
+                                         "idor",
+                                         "penetration",
+                                         "owasp"
+                                     ],
+                        "bio":  "Protege segredos, valida permissões e roda baterias de testes contra regressões."
+                    },
+                    {
+                        "id":  "peixe",
+                        "name":  "Baiacu MiroFish",
+                        "animal":  "Peixe MiroFish",
+                        "role":  "Simulador de Personas",
+                        "floor":  1,
+                        "deskIndex":  0,
+                        "loungeIndex":  0,
+                        "doneIndex":  0,
+                        "color":  "#0ea5e9",
+                        "accent":  "#67e8f9",
+                        "agentId":  "simulador-personas-mirofish",
+                        "keywords":  [
+                                         "mirofish",
+                                         "persona",
+                                         "simula",
+                                         "caotico",
+                                         "perfil",
+                                         "publico",
+                                         "audiencia"
+                                     ],
+                        "bio":  "Simula dezenas de espectadores reais antes de publicar para prever retenção e críticas."
+                    },
+                    {
+                        "id":  "tubarao",
+                        "name":  "Tubarão Comercial",
+                        "animal":  "Tubarão",
+                        "role":  "Comercial \u0026 Funil",
+                        "floor":  1,
+                        "deskIndex":  1,
+                        "loungeIndex":  1,
+                        "doneIndex":  1,
+                        "color":  "#334155",
+                        "accent":  "#10b981",
+                        "agentId":  "ag-comercial",
+                        "keywords":  [
+                                         "comercial",
+                                         "venda",
+                                         "shop",
+                                         "funil",
+                                         "marketing",
+                                         "stripe",
+                                         "pagament",
+                                         "afiliad",
+                                         "monetiz"
+                                     ],
+                        "bio":  "Estrutura funis de vendas, afiliados e ofertas (pronto para ativar TikTok Shop com 1k seg.)."
+                    }
+                ],
+    "states":  {
+                   "coruja":  {
+                                  "id":  "coruja",
+                                  "status":  "working",
+                                  "task":  "Coordenando pauta da agência",
+                                  "lastTool":  "Sistema inicial",
+                                  "updatedAt":  "2026-12-26T18:22:17.455Z",
+                                  "isLiveHook":  false
+                              },
+                   "raposa":  {
+                                  "id":  "raposa",
+                                  "status":  "waiting",
+                                  "task":  "No café aguardando radar de mercado",
+                                  "lastTool":  "Sistema inicial",
+                                  "updatedAt":  "2026-12-26T18:22:17.456Z",
+                                  "isLiveHook":  false
+                              },
+                   "aguia":  {
+                                 "id":  "aguia",
+                                 "status":  "working",
+                                 "task":  "Estruturando ganchos de 60s+",
+                                 "lastTool":  "Sistema inicial",
+                                 "updatedAt":  "2026-12-26T18:22:17.456Z",
+                                 "isLiveHook":  false
+                             },
+                   "gato":  {
+                                "id":  "gato",
+                                "status":  "done",
+                                "task":  "Última revisão concluída",
+                                "lastTool":  "Sistema inicial",
+                                "updatedAt":  "2026-12-26T18:22:17.456Z",
+                                "isLiveHook":  false
+                            },
+                   "camaleao":  {
+                                    "id":  "camaleao",
+                                    "status":  "working",
+                                    "task":  "Gerando artes editoriais 9:16",
+                                    "lastTool":  "Sistema inicial",
+                                    "updatedAt":  "2026-12-26T18:22:17.456Z",
+                                    "isLiveHook":  false
+                                },
+                   "polvo":  {
+                                 "id":  "polvo",
+                                 "status":  "done",
+                                 "task":  "video_vox_pro_01.mp4 finalizado",
+                                 "lastTool":  "Sistema inicial",
+                                 "updatedAt":  "2026-12-26T18:22:17.456Z",
+                                 "isLiveHook":  false
+                             },
+                   "beijaflor":  {
+                                     "id":  "beijaflor",
+                                     "status":  "working",
+                                     "task":  "Ajustando ritmo e motion Remotion",
+                                     "lastTool":  "Sistema inicial",
+                                     "updatedAt":  "2026-12-26T18:22:17.456Z",
+                                     "isLiveHook":  false
+                                 },
+                   "papagaio":  {
+                                    "id":  "papagaio",
+                                    "status":  "waiting",
+                                    "task":  "Trocando ideias de copy no sofá",
+                                    "lastTool":  "Sistema inicial",
+                                    "updatedAt":  "2026-12-26T18:22:17.456Z",
+                                    "isLiveHook":  false
+                                },
+                   "aranha":  {
+                                  "id":  "aranha",
+                                  "status":  "working",
+                                  "task":  "Mantendo servidor 3D e Hooks ao vivo",
+                                  "lastTool":  "Sistema inicial",
+                                  "updatedAt":  "2026-12-26T18:22:17.456Z",
+                                  "isLiveHook":  false
+                              },
+                   "castor":  {
+                                  "id":  "castor",
+                                  "status":  "waiting",
+                                  "task":  "Pausa rápida para café de arquitetura",
+                                  "lastTool":  "Sistema inicial",
+                                  "updatedAt":  "2026-12-26T18:22:17.456Z",
+                                  "isLiveHook":  false
+                              },
+                   "cao":  {
+                               "id":  "cao",
+                               "status":  "done",
+                               "task":  "Auditoria de segurança aprovada",
+                               "lastTool":  "Sistema inicial",
+                               "updatedAt":  "2026-12-26T18:22:17.456Z",
+                               "isLiveHook":  false
+                           },
+                   "peixe":  {
+                                 "id":  "peixe",
+                                 "status":  "waiting",
+                                 "task":  "Aguardando nova rodada MiroFish",
+                                 "lastTool":  "Sistema inicial",
+                                 "updatedAt":  "2026-12-26T18:22:17.456Z",
+                                 "isLiveHook":  false
+                             },
+                   "tubarao":  {
+                                   "id":  "tubarao",
+                                   "status":  "done",
+                                   "task":  "Funil mapeado (pausado até 1k seg.)",
+                                   "lastTool":  "Sistema inicial",
+                                   "updatedAt":  "2026-12-26T18:22:17.456Z",
+                                   "isLiveHook":  false
+                               }
+               },
+    "events":  [
+
+               ],
+    "models":  [
+
+               ],
+    "avatars":  [
+
+                ],
+    "videoAvailable":  false
+}
