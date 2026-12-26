@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>J.Brito HQ • Prédio 3D de Agentes (Online Leve)</title>
+  <link rel="stylesheet" href="./styles.css" />
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+        "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+      }
+    }
+  </script>
+</head>
+<body>
+  <canvas id="scene-canvas" aria-label="Prédio 3D interativo dos agentes da Agência J.Brito"></canvas>
+
+  <header class="topbar glass">
+    <div class="brand">
+      <div class="brand-badge">JB</div>
+      <div>
+        <div class="brand-title">J.BRITO HQ <span class="tag-3d">ONLINE LEVE</span></div>
+        <div class="brand-sub" id="sse-indicator">
+          <span class="pulse-dot" id="sse-dot"></span>
+          <span id="sse-text">Modo Online Leve (0 RAM local)</span>
+        </div>
+      </div>
+    </div>
+
+    <nav class="floor-nav" aria-label="Seletor de andares">
+      <button class="pill active" data-floor="all">Prédio Todo</button>
+      <button class="pill" data-floor="4">4º Direção</button>
+      <button class="pill" data-floor="3">3º Estúdio</button>
+      <button class="pill" data-floor="2">2º Engenharia</button>
+      <button class="pill" data-floor="1">1º MiroFish</button>
+    </nav>
+
+    <div class="top-actions">
+      <button class="btn-outline" id="btn-inventory">Catálogo (102 / 56)</button>
+      <a class="btn-outline link-btn" href="https://joseadson017-crypto.github.io/" rel="noopener">Portfólio</a>
+    </div>
+  </header>
+
+  <aside class="legend glass" aria-label="Legenda de status">
+    <div class="legend-item"><span class="st-dot working"></span> Trabalhando (Mesa)</div>
+    <div class="legend-item"><span class="st-dot waiting"></span> Esperando (Sofá / Café)</div>
+    <div class="legend-item"><span class="st-dot done"></span> Concluído (Varanda)</div>
+    <div class="legend-counts" id="status-counts">0 / 0 / 0</div>
+  </aside>
+
+  <aside class="inspector glass hidden" id="inspector" aria-label="Inspetor de agente ou andar">
+    <button class="close-btn" id="inspector-close" aria-label="Fechar painel">×</button>
+    <div id="inspector-body"></div>
+  </aside>
+
+  <aside class="drawer glass hidden" id="inventory-drawer" aria-label="Catálogo real de agentes e skills">
+    <div class="drawer-head">
+      <div>
+        <div class="drawer-title">Catálogo da Empresa</div>
+        <div class="drawer-sub" id="inv-summary">Carregando...</div>
+      </div>
+      <button class="close-btn" id="inv-close" aria-label="Fechar catálogo">×</button>
+    </div>
+    <div class="inv-tabs">
+      <button class="inv-tab active" data-tab="all">Todos</button>
+      <button class="inv-tab" data-tab="claude">Claude</button>
+      <button class="inv-tab" data-tab="opencode">OpenCode</button>
+      <button class="inv-tab" data-tab="skills">Skills</button>
+    </div>
+    <input class="inv-search" id="inv-search" type="search" placeholder="Filtrar agente ou skill..." />
+    <div class="inv-list" id="inv-list"></div>
+  </aside>
+
+  <footer class="bottom-bar glass">
+    <div class="ctrl-group">
+      <button class="ctrl-btn primary" id="btn-demo">▶ Simular Fluxo</button>
+      <button class="ctrl-btn" id="btn-all-work">💻 Mesas</button>
+      <button class="ctrl-btn" id="btn-all-wait">☕ Sofá</button>
+      <button class="ctrl-btn" id="btn-all-done">✅ Concluídos</button>
+    </div>
+    <div class="hook-feed" id="hook-feed" aria-live="polite">
+      <span class="feed-label">STATUS</span>
+      <span class="feed-text" id="feed-latest">Modo Online Leve — clique em qualquer mascote</span>
+    </div>
+  </footer>
+
+  <div class="floating-labels" id="labels-layer"></div>
+  <div class="toast hidden" id="toast"></div>
+
+  <script type="module" src="./app.js"></script>
+</body>
+</html>
