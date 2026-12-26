@@ -1,0 +1,1622 @@
+{
+    "scannedAt":  "2026-12-26T18:22:22.500Z",
+    "counts":  {
+                   "claudeAgents":  69,
+                   "opencodeAgents":  33,
+                   "totalAgents":  102,
+                   "skills":  56
+               },
+    "claudeAgents":  [
+                         {
+                             "name":  "ag-cara-da-ti",
+                             "source":  "claude",
+                             "floor":  2
+                         },
+                         {
+                             "name":  "ag-comercial",
+                             "source":  "claude",
+                             "floor":  1
+                         },
+                         {
+                             "name":  "ag-copywriter",
+                             "source":  "claude",
+                             "floor":  3
+                         },
+                         {
+                             "name":  "ag-designer-carrossel",
+                             "source":  "claude",
+                             "floor":  3
+                         },
+                         {
+                             "name":  "ag-designer-pagina",
+                             "source":  "claude",
+                             "floor":  3
+                         },
+                         {
+                             "name":  "ag-diretor",
+                             "source":  "claude",
+                             "floor":  4
+                         },
+                         {
+                             "name":  "ag-editor-video",
+                             "source":  "claude",
+                             "floor":  3
+                         },
+                         {
+                             "name":  "ag-espiao",
+                             "source":  "claude",
+                             "floor":  4
+                         },
+                         {
+                             "name":  "ag-estrategista",
+                             "source":  "claude",
+                             "floor":  4
+                         },
+                         {
+                             "name":  "ag-gestor-trafego",
+                             "source":  "claude",
+                             "floor":  4
+                         },
+                         {
+                             "name":  "ag-motion-designer",
+                             "source":  "claude",
+                             "floor":  3
+                         },
+                         {
+                             "name":  "ag-revisor",
+                             "source":  "claude",
+                             "floor":  4
+                         },
+                         {
+                             "name":  "ag-social-media",
+                             "source":  "claude",
+                             "floor":  3
+                         },
+                         {
+                             "name":  "analista-concorrentes",
+                             "source":  "claude",
+                             "floor":  3
+                         },
+                         {
+                             "name":  "analista-requisitos",
+                             "source":  "claude",
+                             "floor":  3
+                         },
+                         {
+                             "name":  "animador-motion-graphics",
+                             "source":  "claude",
+                             "floor":  3
+                         },
+                         {
+                             "name":  "arquiteto-sistema",
+                             "source":  "claude",
+                             "floor":  3
+                         },
+                         {
+                             "name":  "auditor-acessibilidade",
+                             "source":  "claude",
+                             "floor":  4
+                         },
+                         {
+                             "name":  "auditor-dependencias",
+                             "source":  "claude",
+                             "floor":  4
+                         },
+                         {
+                             "name":  "auditor-lgpd-compliance",
+                             "source":  "claude",
+                             "floor":  4
+                         },
+                         {
+                             "name":  "auditor-retencao-conversao",
+                             "source":  "claude",
+                             "floor":  1
+                         },
+                         {
+                             "name":  "auditor-seguranca",
+                             "source":  "claude",
+                             "floor":  2
+                         },
+                         {
+                             "name":  "benchmark-github-mercado",
+                             "source":  "claude",
+                             "floor":  2
+                         },
+                         {
+                             "name":  "caca-bugs",
+                             "source":  "claude",
+                             "floor":  2
+                         },
+                         {
+                             "name":  "designer-contratos",
+                             "source":  "claude",
+                             "floor":  3
+                         },
+                         {
+                             "name":  "designer-thumbnails-capas",
+                             "source":  "claude",
+                             "floor":  3
+                         },
+                         {
+                             "name":  "designer-ui-ux",
+                             "source":  "claude",
+                             "floor":  3
+                         },
+                         {
+                             "name":  "diretor-arte-identidade",
+                             "source":  "claude",
+                             "floor":  2
+                         },
+                         {
+                             "name":  "diretor-edicao-cinematografica",
+                             "source":  "claude",
+                             "floor":  4
+                         },
+                         {
+                             "name":  "diretor-empresa-conteudo",
+                             "source":  "claude",
+                             "floor":  4
+                         },
+                         {
+                             "name":  "diretor-personagens-3d-pixar",
+                             "source":  "claude",
+                             "floor":  1
+                         },
+                         {
+                             "name":  "diretor-video-remotion",
+                             "source":  "claude",
+                             "floor":  3
+                         },
+                         {
+                             "name":  "documentador-tecnico",
+                             "source":  "claude",
+                             "floor":  4
+                         },
+                         {
+                             "name":  "editor-drama-moviepy-manim",
+                             "source":  "claude",
+                             "floor":  3
+                         },
+                         {
+                             "name":  "engenheiro-audio-tts-legendas",
+                             "source":  "claude",
+                             "floor":  3
+                         },
+                         {
+                             "name":  "engenheiro-backend",
+                             "source":  "claude",
+                             "floor":  2
+                         },
+                         {
+                             "name":  "engenheiro-desmontagem-viral",
+                             "source":  "claude",
+                             "floor":  4
+                         },
+                         {
+                             "name":  "engenheiro-frontend",
+                             "source":  "claude",
+                             "floor":  2
+                         },
+                         {
+                             "name":  "engenheiro-ia-rag",
+                             "source":  "claude",
+                             "floor":  4
+                         },
+                         {
+                             "name":  "engenheiro-testes-carga",
+                             "source":  "claude",
+                             "floor":  2
+                         },
+                         {
+                             "name":  "especialista-animacoes",
+                             "source":  "claude",
+                             "floor":  3
+                         },
+                         {
+                             "name":  "especialista-apis",
+                             "source":  "claude",
+                             "floor":  2
+                         },
+                         {
+                             "name":  "especialista-auth-rbac",
+                             "source":  "claude",
+                             "floor":  2
+                         },
+                         {
+                             "name":  "especialista-design-system",
+                             "source":  "claude",
+                             "floor":  3
+                         },
+                         {
+                             "name":  "especialista-funil-tiktok-shop",
+                             "source":  "claude",
+                             "floor":  3
+                         },
+                         {
+                             "name":  "especialista-integracoes",
+                             "source":  "claude",
+                             "floor":  2
+                         },
+                         {
+                             "name":  "especialista-mensageria-filas",
+                             "source":  "claude",
+                             "floor":  4
+                         },
+                         {
+                             "name":  "especialista-microcopy-ux",
+                             "source":  "claude",
+                             "floor":  3
+                         },
+                         {
+                             "name":  "especialista-mobile-pwa",
+                             "source":  "claude",
+                             "floor":  4
+                         },
+                         {
+                             "name":  "especialista-motion-css-svg",
+                             "source":  "claude",
+                             "floor":  3
+                         },
+                         {
+                             "name":  "especialista-pagamentos-webhooks",
+                             "source":  "claude",
+                             "floor":  1
+                         },
+                         {
+                             "name":  "especialista-performance",
+                             "source":  "claude",
+                             "floor":  2
+                         },
+                         {
+                             "name":  "especialista-python-automacao",
+                             "source":  "claude",
+                             "floor":  2
+                         },
+                         {
+                             "name":  "especialista-realtime-websockets",
+                             "source":  "claude",
+                             "floor":  2
+                         },
+                         {
+                             "name":  "especialista-refatoracao-limpa",
+                             "source":  "claude",
+                             "floor":  2
+                         },
+                         {
+                             "name":  "especialista-responsividade",
+                             "source":  "claude",
+                             "floor":  4
+                         },
+                         {
+                             "name":  "especialista-sql",
+                             "source":  "claude",
+                             "floor":  2
+                         },
+                         {
+                             "name":  "especialista-typescript-node",
+                             "source":  "claude",
+                             "floor":  4
+                         },
+                         {
+                             "name":  "modelador-dados",
+                             "source":  "claude",
+                             "floor":  2
+                         },
+                         {
+                             "name":  "otimizador-queries",
+                             "source":  "claude",
+                             "floor":  2
+                         },
+                         {
+                             "name":  "produtor-moneyprinter-ffmpeg",
+                             "source":  "claude",
+                             "floor":  4
+                         },
+                         {
+                             "name":  "qa-e2e",
+                             "source":  "claude",
+                             "floor":  2
+                         },
+                         {
+                             "name":  "qa-unitario",
+                             "source":  "claude",
+                             "floor":  2
+                         },
+                         {
+                             "name":  "raciocinio",
+                             "source":  "claude",
+                             "floor":  4
+                         },
+                         {
+                             "name":  "revisor",
+                             "source":  "claude",
+                             "floor":  4
+                         },
+                         {
+                             "name":  "roteirista-novelinha-episodios",
+                             "source":  "claude",
+                             "floor":  4
+                         },
+                         {
+                             "name":  "simulador-personas-mirofish",
+                             "source":  "claude",
+                             "floor":  1
+                         },
+                         {
+                             "name":  "testes",
+                             "source":  "claude",
+                             "floor":  2
+                         },
+                         {
+                             "name":  "verificador-regressao",
+                             "source":  "claude",
+                             "floor":  4
+                         }
+                     ],
+    "opencodeAgents":  [
+                           {
+                               "name":  "adaptador-multicanal-reels-shorts",
+                               "source":  "opencode",
+                               "floor":  3
+                           },
+                           {
+                               "name":  "analista-metricas-retencao",
+                               "source":  "opencode",
+                               "floor":  4
+                           },
+                           {
+                               "name":  "analista-produto",
+                               "source":  "opencode",
+                               "floor":  4
+                           },
+                           {
+                               "name":  "arquiteto-cloud-iac",
+                               "source":  "opencode",
+                               "floor":  3
+                           },
+                           {
+                               "name":  "auditor-prompts",
+                               "source":  "opencode",
+                               "floor":  4
+                           },
+                           {
+                               "name":  "auditor-qualidade-entrega",
+                               "source":  "opencode",
+                               "floor":  4
+                           },
+                           {
+                               "name":  "automacao-scripts",
+                               "source":  "opencode",
+                               "floor":  4
+                           },
+                           {
+                               "name":  "cacador-referencias-github",
+                               "source":  "opencode",
+                               "floor":  2
+                           },
+                           {
+                               "name":  "coordenador-fila-tarefas",
+                               "source":  "opencode",
+                               "floor":  4
+                           },
+                           {
+                               "name":  "devops-ci",
+                               "source":  "opencode",
+                               "floor":  2
+                           },
+                           {
+                               "name":  "diretor-personagens-3d-pixar",
+                               "source":  "opencode",
+                               "floor":  1
+                           },
+                           {
+                               "name":  "docker-infra",
+                               "source":  "opencode",
+                               "floor":  2
+                           },
+                           {
+                               "name":  "editor-drama-moviepy-manim",
+                               "source":  "opencode",
+                               "floor":  3
+                           },
+                           {
+                               "name":  "editor-legendas-hashtags",
+                               "source":  "opencode",
+                               "floor":  3
+                           },
+                           {
+                               "name":  "engenheiro-etl",
+                               "source":  "opencode",
+                               "floor":  4
+                           },
+                           {
+                               "name":  "engenheiro-incidentes-rollback",
+                               "source":  "opencode",
+                               "floor":  2
+                           },
+                           {
+                               "name":  "escritor-readme",
+                               "source":  "opencode",
+                               "floor":  4
+                           },
+                           {
+                               "name":  "especialista-cache",
+                               "source":  "opencode",
+                               "floor":  4
+                           },
+                           {
+                               "name":  "especialista-entregabilidade-notif",
+                               "source":  "opencode",
+                               "floor":  2
+                           },
+                           {
+                               "name":  "especialista-logs",
+                               "source":  "opencode",
+                               "floor":  4
+                           },
+                           {
+                               "name":  "especialista-observabilidade-sre",
+                               "source":  "opencode",
+                               "floor":  2
+                           },
+                           {
+                               "name":  "especialista-seo-growth",
+                               "source":  "opencode",
+                               "floor":  1
+                           },
+                           {
+                               "name":  "estrategista-calendario-tiktok",
+                               "source":  "opencode",
+                               "floor":  3
+                           },
+                           {
+                               "name":  "explorador-codebase",
+                               "source":  "opencode",
+                               "floor":  2
+                           },
+                           {
+                               "name":  "gestor-backups-arquivos",
+                               "source":  "opencode",
+                               "floor":  3
+                           },
+                           {
+                               "name":  "guardiao-economia-tokens",
+                               "source":  "opencode",
+                               "floor":  4
+                           },
+                           {
+                               "name":  "inteligencia-precos",
+                               "source":  "opencode",
+                               "floor":  4
+                           },
+                           {
+                               "name":  "migrador-codigo",
+                               "source":  "opencode",
+                               "floor":  4
+                           },
+                           {
+                               "name":  "pesquisador-audiencia-comentarios",
+                               "source":  "opencode",
+                               "floor":  3
+                           },
+                           {
+                               "name":  "pesquisador-tendencias-virais",
+                               "source":  "opencode",
+                               "floor":  3
+                           },
+                           {
+                               "name":  "revisor-contratos",
+                               "source":  "opencode",
+                               "floor":  2
+                           },
+                           {
+                               "name":  "roteirista-ganchos-virais",
+                               "source":  "opencode",
+                               "floor":  3
+                           },
+                           {
+                               "name":  "roteirista-novelinha-episodios",
+                               "source":  "opencode",
+                               "floor":  4
+                           }
+                       ],
+    "skills":  [
+                   {
+                       "name":  "ab-testing",
+                       "source":  "skill",
+                       "floor":  2
+                   },
+                   {
+                       "name":  "ad-creative",
+                       "source":  "skill",
+                       "floor":  2
+                   },
+                   {
+                       "name":  "ads",
+                       "source":  "skill",
+                       "floor":  4
+                   },
+                   {
+                       "name":  "ai-seo",
+                       "source":  "skill",
+                       "floor":  4
+                   },
+                   {
+                       "name":  "analytics",
+                       "source":  "skill",
+                       "floor":  2
+                   },
+                   {
+                       "name":  "aso",
+                       "source":  "skill",
+                       "floor":  4
+                   },
+                   {
+                       "name":  "attribution",
+                       "source":  "skill",
+                       "floor":  2
+                   },
+                   {
+                       "name":  "brainstorming",
+                       "source":  "skill",
+                       "floor":  4
+                   },
+                   {
+                       "name":  "churn-prevention",
+                       "source":  "skill",
+                       "floor":  2
+                   },
+                   {
+                       "name":  "co-marketing",
+                       "source":  "skill",
+                       "floor":  2
+                   },
+                   {
+                       "name":  "cold-email",
+                       "source":  "skill",
+                       "floor":  4
+                   },
+                   {
+                       "name":  "community-marketing",
+                       "source":  "skill",
+                       "floor":  2
+                   },
+                   {
+                       "name":  "competitor-profiling",
+                       "source":  "skill",
+                       "floor":  2
+                   },
+                   {
+                       "name":  "diagnosing-superpowers",
+                       "source":  "skill",
+                       "floor":  4
+                   },
+                   {
+                       "name":  "dispatching-parallel-agents",
+                       "source":  "skill",
+                       "floor":  4
+                   },
+                   {
+                       "name":  "executing-plans",
+                       "source":  "skill",
+                       "floor":  2
+                   },
+                   {
+                       "name":  "finishing-a-development-branch",
+                       "source":  "skill",
+                       "floor":  2
+                   },
+                   {
+                       "name":  "novelinha-ia-episodios",
+                       "source":  "skill",
+                       "floor":  4
+                   },
+                   {
+                       "name":  "receiving-code-review",
+                       "source":  "skill",
+                       "floor":  2
+                   },
+                   {
+                       "name":  "remotion-shorts-skill",
+                       "source":  "skill",
+                       "floor":  3
+                   },
+                   {
+                       "name":  "requesting-code-review",
+                       "source":  "skill",
+                       "floor":  2
+                   },
+                   {
+                       "name":  "subagent-driven-development",
+                       "source":  "skill",
+                       "floor":  2
+                   },
+                   {
+                       "name":  "systematic-debugging",
+                       "source":  "skill",
+                       "floor":  2
+                   },
+                   {
+                       "name":  "test-driven-development",
+                       "source":  "skill",
+                       "floor":  2
+                   },
+                   {
+                       "name":  "tt-audience-insights",
+                       "source":  "skill",
+                       "floor":  4
+                   },
+                   {
+                       "name":  "tt-caption-writer",
+                       "source":  "skill",
+                       "floor":  2
+                   },
+                   {
+                       "name":  "tt-content-planner",
+                       "source":  "skill",
+                       "floor":  4
+                   },
+                   {
+                       "name":  "tt-hook-scripter",
+                       "source":  "skill",
+                       "floor":  4
+                   },
+                   {
+                       "name":  "tt-humanizer",
+                       "source":  "skill",
+                       "floor":  4
+                   },
+                   {
+                       "name":  "tt-profile-optimizer",
+                       "source":  "skill",
+                       "floor":  2
+                   },
+                   {
+                       "name":  "tt-repurposer",
+                       "source":  "skill",
+                       "floor":  4
+                   },
+                   {
+                       "name":  "tt-trend-mapper",
+                       "source":  "skill",
+                       "floor":  4
+                   },
+                   {
+                       "name":  "using-git-worktrees",
+                       "source":  "skill",
+                       "floor":  2
+                   },
+                   {
+                       "name":  "using-superpowers",
+                       "source":  "skill",
+                       "floor":  4
+                   },
+                   {
+                       "name":  "verification-before-completion",
+                       "source":  "skill",
+                       "floor":  2
+                   },
+                   {
+                       "name":  "virality",
+                       "source":  "skill",
+                       "floor":  3
+                   },
+                   {
+                       "name":  "vox-anthropic",
+                       "source":  "skill",
+                       "floor":  4
+                   },
+                   {
+                       "name":  "vox-breakdown",
+                       "source":  "skill",
+                       "floor":  4
+                   },
+                   {
+                       "name":  "vox-dan-koe",
+                       "source":  "skill",
+                       "floor":  4
+                   },
+                   {
+                       "name":  "vox-explainer-video",
+                       "source":  "skill",
+                       "floor":  3
+                   },
+                   {
+                       "name":  "vox-graph",
+                       "source":  "skill",
+                       "floor":  4
+                   },
+                   {
+                       "name":  "vox-kurzgesagt",
+                       "source":  "skill",
+                       "floor":  4
+                   },
+                   {
+                       "name":  "vox-low-poly",
+                       "source":  "skill",
+                       "floor":  4
+                   },
+                   {
+                       "name":  "vox-map-route",
+                       "source":  "skill",
+                       "floor":  4
+                   },
+                   {
+                       "name":  "vox-minecraft",
+                       "source":  "skill",
+                       "floor":  4
+                   },
+                   {
+                       "name":  "vox-minimalistic-graphics",
+                       "source":  "skill",
+                       "floor":  2
+                   },
+                   {
+                       "name":  "vox-ps2",
+                       "source":  "skill",
+                       "floor":  4
+                   },
+                   {
+                       "name":  "vox-remotion-motion-graphics",
+                       "source":  "skill",
+                       "floor":  3
+                   },
+                   {
+                       "name":  "vox-roblox",
+                       "source":  "skill",
+                       "floor":  4
+                   },
+                   {
+                       "name":  "vox-sims",
+                       "source":  "skill",
+                       "floor":  4
+                   },
+                   {
+                       "name":  "vox-stick-figure",
+                       "source":  "skill",
+                       "floor":  2
+                   },
+                   {
+                       "name":  "vox-vox",
+                       "source":  "skill",
+                       "floor":  4
+                   },
+                   {
+                       "name":  "vox-zach-3d-films",
+                       "source":  "skill",
+                       "floor":  4
+                   },
+                   {
+                       "name":  "vox-zach-d-films",
+                       "source":  "skill",
+                       "floor":  4
+                   },
+                   {
+                       "name":  "writing-plans",
+                       "source":  "skill",
+                       "floor":  2
+                   },
+                   {
+                       "name":  "writing-skills",
+                       "source":  "skill",
+                       "floor":  2
+                   }
+               ],
+    "byFloor":  {
+                    "1":  {
+                              "agents":  [
+                                             {
+                                                 "name":  "ag-comercial",
+                                                 "source":  "claude",
+                                                 "floor":  1
+                                             },
+                                             {
+                                                 "name":  "auditor-retencao-conversao",
+                                                 "source":  "claude",
+                                                 "floor":  1
+                                             },
+                                             {
+                                                 "name":  "diretor-personagens-3d-pixar",
+                                                 "source":  "claude",
+                                                 "floor":  1
+                                             },
+                                             {
+                                                 "name":  "especialista-pagamentos-webhooks",
+                                                 "source":  "claude",
+                                                 "floor":  1
+                                             },
+                                             {
+                                                 "name":  "simulador-personas-mirofish",
+                                                 "source":  "claude",
+                                                 "floor":  1
+                                             },
+                                             {
+                                                 "name":  "diretor-personagens-3d-pixar",
+                                                 "source":  "opencode",
+                                                 "floor":  1
+                                             },
+                                             {
+                                                 "name":  "especialista-seo-growth",
+                                                 "source":  "opencode",
+                                                 "floor":  1
+                                             }
+                                         ],
+                              "skills":  [
+
+                                         ]
+                          },
+                    "2":  {
+                              "agents":  [
+                                             {
+                                                 "name":  "ag-cara-da-ti",
+                                                 "source":  "claude",
+                                                 "floor":  2
+                                             },
+                                             {
+                                                 "name":  "auditor-seguranca",
+                                                 "source":  "claude",
+                                                 "floor":  2
+                                             },
+                                             {
+                                                 "name":  "benchmark-github-mercado",
+                                                 "source":  "claude",
+                                                 "floor":  2
+                                             },
+                                             {
+                                                 "name":  "caca-bugs",
+                                                 "source":  "claude",
+                                                 "floor":  2
+                                             },
+                                             {
+                                                 "name":  "diretor-arte-identidade",
+                                                 "source":  "claude",
+                                                 "floor":  2
+                                             },
+                                             {
+                                                 "name":  "engenheiro-backend",
+                                                 "source":  "claude",
+                                                 "floor":  2
+                                             },
+                                             {
+                                                 "name":  "engenheiro-frontend",
+                                                 "source":  "claude",
+                                                 "floor":  2
+                                             },
+                                             {
+                                                 "name":  "engenheiro-testes-carga",
+                                                 "source":  "claude",
+                                                 "floor":  2
+                                             },
+                                             {
+                                                 "name":  "especialista-apis",
+                                                 "source":  "claude",
+                                                 "floor":  2
+                                             },
+                                             {
+                                                 "name":  "especialista-auth-rbac",
+                                                 "source":  "claude",
+                                                 "floor":  2
+                                             },
+                                             {
+                                                 "name":  "especialista-integracoes",
+                                                 "source":  "claude",
+                                                 "floor":  2
+                                             },
+                                             {
+                                                 "name":  "especialista-performance",
+                                                 "source":  "claude",
+                                                 "floor":  2
+                                             },
+                                             {
+                                                 "name":  "especialista-python-automacao",
+                                                 "source":  "claude",
+                                                 "floor":  2
+                                             },
+                                             {
+                                                 "name":  "especialista-realtime-websockets",
+                                                 "source":  "claude",
+                                                 "floor":  2
+                                             },
+                                             {
+                                                 "name":  "especialista-refatoracao-limpa",
+                                                 "source":  "claude",
+                                                 "floor":  2
+                                             },
+                                             {
+                                                 "name":  "especialista-sql",
+                                                 "source":  "claude",
+                                                 "floor":  2
+                                             },
+                                             {
+                                                 "name":  "modelador-dados",
+                                                 "source":  "claude",
+                                                 "floor":  2
+                                             },
+                                             {
+                                                 "name":  "otimizador-queries",
+                                                 "source":  "claude",
+                                                 "floor":  2
+                                             },
+                                             {
+                                                 "name":  "qa-e2e",
+                                                 "source":  "claude",
+                                                 "floor":  2
+                                             },
+                                             {
+                                                 "name":  "qa-unitario",
+                                                 "source":  "claude",
+                                                 "floor":  2
+                                             },
+                                             {
+                                                 "name":  "testes",
+                                                 "source":  "claude",
+                                                 "floor":  2
+                                             },
+                                             {
+                                                 "name":  "cacador-referencias-github",
+                                                 "source":  "opencode",
+                                                 "floor":  2
+                                             },
+                                             {
+                                                 "name":  "devops-ci",
+                                                 "source":  "opencode",
+                                                 "floor":  2
+                                             },
+                                             {
+                                                 "name":  "docker-infra",
+                                                 "source":  "opencode",
+                                                 "floor":  2
+                                             },
+                                             {
+                                                 "name":  "engenheiro-incidentes-rollback",
+                                                 "source":  "opencode",
+                                                 "floor":  2
+                                             },
+                                             {
+                                                 "name":  "especialista-entregabilidade-notif",
+                                                 "source":  "opencode",
+                                                 "floor":  2
+                                             },
+                                             {
+                                                 "name":  "especialista-observabilidade-sre",
+                                                 "source":  "opencode",
+                                                 "floor":  2
+                                             },
+                                             {
+                                                 "name":  "explorador-codebase",
+                                                 "source":  "opencode",
+                                                 "floor":  2
+                                             },
+                                             {
+                                                 "name":  "revisor-contratos",
+                                                 "source":  "opencode",
+                                                 "floor":  2
+                                             }
+                                         ],
+                              "skills":  [
+                                             {
+                                                 "name":  "ab-testing",
+                                                 "source":  "skill",
+                                                 "floor":  2
+                                             },
+                                             {
+                                                 "name":  "ad-creative",
+                                                 "source":  "skill",
+                                                 "floor":  2
+                                             },
+                                             {
+                                                 "name":  "analytics",
+                                                 "source":  "skill",
+                                                 "floor":  2
+                                             },
+                                             {
+                                                 "name":  "attribution",
+                                                 "source":  "skill",
+                                                 "floor":  2
+                                             },
+                                             {
+                                                 "name":  "churn-prevention",
+                                                 "source":  "skill",
+                                                 "floor":  2
+                                             },
+                                             {
+                                                 "name":  "co-marketing",
+                                                 "source":  "skill",
+                                                 "floor":  2
+                                             },
+                                             {
+                                                 "name":  "community-marketing",
+                                                 "source":  "skill",
+                                                 "floor":  2
+                                             },
+                                             {
+                                                 "name":  "competitor-profiling",
+                                                 "source":  "skill",
+                                                 "floor":  2
+                                             },
+                                             {
+                                                 "name":  "executing-plans",
+                                                 "source":  "skill",
+                                                 "floor":  2
+                                             },
+                                             {
+                                                 "name":  "finishing-a-development-branch",
+                                                 "source":  "skill",
+                                                 "floor":  2
+                                             },
+                                             {
+                                                 "name":  "receiving-code-review",
+                                                 "source":  "skill",
+                                                 "floor":  2
+                                             },
+                                             {
+                                                 "name":  "requesting-code-review",
+                                                 "source":  "skill",
+                                                 "floor":  2
+                                             },
+                                             {
+                                                 "name":  "subagent-driven-development",
+                                                 "source":  "skill",
+                                                 "floor":  2
+                                             },
+                                             {
+                                                 "name":  "systematic-debugging",
+                                                 "source":  "skill",
+                                                 "floor":  2
+                                             },
+                                             {
+                                                 "name":  "test-driven-development",
+                                                 "source":  "skill",
+                                                 "floor":  2
+                                             },
+                                             {
+                                                 "name":  "tt-caption-writer",
+                                                 "source":  "skill",
+                                                 "floor":  2
+                                             },
+                                             {
+                                                 "name":  "tt-profile-optimizer",
+                                                 "source":  "skill",
+                                                 "floor":  2
+                                             },
+                                             {
+                                                 "name":  "using-git-worktrees",
+                                                 "source":  "skill",
+                                                 "floor":  2
+                                             },
+                                             {
+                                                 "name":  "verification-before-completion",
+                                                 "source":  "skill",
+                                                 "floor":  2
+                                             },
+                                             {
+                                                 "name":  "vox-minimalistic-graphics",
+                                                 "source":  "skill",
+                                                 "floor":  2
+                                             },
+                                             {
+                                                 "name":  "vox-stick-figure",
+                                                 "source":  "skill",
+                                                 "floor":  2
+                                             },
+                                             {
+                                                 "name":  "writing-plans",
+                                                 "source":  "skill",
+                                                 "floor":  2
+                                             },
+                                             {
+                                                 "name":  "writing-skills",
+                                                 "source":  "skill",
+                                                 "floor":  2
+                                             }
+                                         ]
+                          },
+                    "3":  {
+                              "agents":  [
+                                             {
+                                                 "name":  "ag-copywriter",
+                                                 "source":  "claude",
+                                                 "floor":  3
+                                             },
+                                             {
+                                                 "name":  "ag-designer-carrossel",
+                                                 "source":  "claude",
+                                                 "floor":  3
+                                             },
+                                             {
+                                                 "name":  "ag-designer-pagina",
+                                                 "source":  "claude",
+                                                 "floor":  3
+                                             },
+                                             {
+                                                 "name":  "ag-editor-video",
+                                                 "source":  "claude",
+                                                 "floor":  3
+                                             },
+                                             {
+                                                 "name":  "ag-motion-designer",
+                                                 "source":  "claude",
+                                                 "floor":  3
+                                             },
+                                             {
+                                                 "name":  "ag-social-media",
+                                                 "source":  "claude",
+                                                 "floor":  3
+                                             },
+                                             {
+                                                 "name":  "analista-concorrentes",
+                                                 "source":  "claude",
+                                                 "floor":  3
+                                             },
+                                             {
+                                                 "name":  "analista-requisitos",
+                                                 "source":  "claude",
+                                                 "floor":  3
+                                             },
+                                             {
+                                                 "name":  "animador-motion-graphics",
+                                                 "source":  "claude",
+                                                 "floor":  3
+                                             },
+                                             {
+                                                 "name":  "arquiteto-sistema",
+                                                 "source":  "claude",
+                                                 "floor":  3
+                                             },
+                                             {
+                                                 "name":  "designer-contratos",
+                                                 "source":  "claude",
+                                                 "floor":  3
+                                             },
+                                             {
+                                                 "name":  "designer-thumbnails-capas",
+                                                 "source":  "claude",
+                                                 "floor":  3
+                                             },
+                                             {
+                                                 "name":  "designer-ui-ux",
+                                                 "source":  "claude",
+                                                 "floor":  3
+                                             },
+                                             {
+                                                 "name":  "diretor-video-remotion",
+                                                 "source":  "claude",
+                                                 "floor":  3
+                                             },
+                                             {
+                                                 "name":  "editor-drama-moviepy-manim",
+                                                 "source":  "claude",
+                                                 "floor":  3
+                                             },
+                                             {
+                                                 "name":  "engenheiro-audio-tts-legendas",
+                                                 "source":  "claude",
+                                                 "floor":  3
+                                             },
+                                             {
+                                                 "name":  "especialista-animacoes",
+                                                 "source":  "claude",
+                                                 "floor":  3
+                                             },
+                                             {
+                                                 "name":  "especialista-design-system",
+                                                 "source":  "claude",
+                                                 "floor":  3
+                                             },
+                                             {
+                                                 "name":  "especialista-funil-tiktok-shop",
+                                                 "source":  "claude",
+                                                 "floor":  3
+                                             },
+                                             {
+                                                 "name":  "especialista-microcopy-ux",
+                                                 "source":  "claude",
+                                                 "floor":  3
+                                             },
+                                             {
+                                                 "name":  "especialista-motion-css-svg",
+                                                 "source":  "claude",
+                                                 "floor":  3
+                                             },
+                                             {
+                                                 "name":  "adaptador-multicanal-reels-shorts",
+                                                 "source":  "opencode",
+                                                 "floor":  3
+                                             },
+                                             {
+                                                 "name":  "arquiteto-cloud-iac",
+                                                 "source":  "opencode",
+                                                 "floor":  3
+                                             },
+                                             {
+                                                 "name":  "editor-drama-moviepy-manim",
+                                                 "source":  "opencode",
+                                                 "floor":  3
+                                             },
+                                             {
+                                                 "name":  "editor-legendas-hashtags",
+                                                 "source":  "opencode",
+                                                 "floor":  3
+                                             },
+                                             {
+                                                 "name":  "estrategista-calendario-tiktok",
+                                                 "source":  "opencode",
+                                                 "floor":  3
+                                             },
+                                             {
+                                                 "name":  "gestor-backups-arquivos",
+                                                 "source":  "opencode",
+                                                 "floor":  3
+                                             },
+                                             {
+                                                 "name":  "pesquisador-audiencia-comentarios",
+                                                 "source":  "opencode",
+                                                 "floor":  3
+                                             },
+                                             {
+                                                 "name":  "pesquisador-tendencias-virais",
+                                                 "source":  "opencode",
+                                                 "floor":  3
+                                             },
+                                             {
+                                                 "name":  "roteirista-ganchos-virais",
+                                                 "source":  "opencode",
+                                                 "floor":  3
+                                             }
+                                         ],
+                              "skills":  [
+                                             {
+                                                 "name":  "remotion-shorts-skill",
+                                                 "source":  "skill",
+                                                 "floor":  3
+                                             },
+                                             {
+                                                 "name":  "virality",
+                                                 "source":  "skill",
+                                                 "floor":  3
+                                             },
+                                             {
+                                                 "name":  "vox-explainer-video",
+                                                 "source":  "skill",
+                                                 "floor":  3
+                                             },
+                                             {
+                                                 "name":  "vox-remotion-motion-graphics",
+                                                 "source":  "skill",
+                                                 "floor":  3
+                                             }
+                                         ]
+                          },
+                    "4":  {
+                              "agents":  [
+                                             {
+                                                 "name":  "ag-diretor",
+                                                 "source":  "claude",
+                                                 "floor":  4
+                                             },
+                                             {
+                                                 "name":  "ag-espiao",
+                                                 "source":  "claude",
+                                                 "floor":  4
+                                             },
+                                             {
+                                                 "name":  "ag-estrategista",
+                                                 "source":  "claude",
+                                                 "floor":  4
+                                             },
+                                             {
+                                                 "name":  "ag-gestor-trafego",
+                                                 "source":  "claude",
+                                                 "floor":  4
+                                             },
+                                             {
+                                                 "name":  "ag-revisor",
+                                                 "source":  "claude",
+                                                 "floor":  4
+                                             },
+                                             {
+                                                 "name":  "auditor-acessibilidade",
+                                                 "source":  "claude",
+                                                 "floor":  4
+                                             },
+                                             {
+                                                 "name":  "auditor-dependencias",
+                                                 "source":  "claude",
+                                                 "floor":  4
+                                             },
+                                             {
+                                                 "name":  "auditor-lgpd-compliance",
+                                                 "source":  "claude",
+                                                 "floor":  4
+                                             },
+                                             {
+                                                 "name":  "diretor-edicao-cinematografica",
+                                                 "source":  "claude",
+                                                 "floor":  4
+                                             },
+                                             {
+                                                 "name":  "diretor-empresa-conteudo",
+                                                 "source":  "claude",
+                                                 "floor":  4
+                                             },
+                                             {
+                                                 "name":  "documentador-tecnico",
+                                                 "source":  "claude",
+                                                 "floor":  4
+                                             },
+                                             {
+                                                 "name":  "engenheiro-desmontagem-viral",
+                                                 "source":  "claude",
+                                                 "floor":  4
+                                             },
+                                             {
+                                                 "name":  "engenheiro-ia-rag",
+                                                 "source":  "claude",
+                                                 "floor":  4
+                                             },
+                                             {
+                                                 "name":  "especialista-mensageria-filas",
+                                                 "source":  "claude",
+                                                 "floor":  4
+                                             },
+                                             {
+                                                 "name":  "especialista-mobile-pwa",
+                                                 "source":  "claude",
+                                                 "floor":  4
+                                             },
+                                             {
+                                                 "name":  "especialista-responsividade",
+                                                 "source":  "claude",
+                                                 "floor":  4
+                                             },
+                                             {
+                                                 "name":  "especialista-typescript-node",
+                                                 "source":  "claude",
+                                                 "floor":  4
+                                             },
+                                             {
+                                                 "name":  "produtor-moneyprinter-ffmpeg",
+                                                 "source":  "claude",
+                                                 "floor":  4
+                                             },
+                                             {
+                                                 "name":  "raciocinio",
+                                                 "source":  "claude",
+                                                 "floor":  4
+                                             },
+                                             {
+                                                 "name":  "revisor",
+                                                 "source":  "claude",
+                                                 "floor":  4
+                                             },
+                                             {
+                                                 "name":  "roteirista-novelinha-episodios",
+                                                 "source":  "claude",
+                                                 "floor":  4
+                                             },
+                                             {
+                                                 "name":  "verificador-regressao",
+                                                 "source":  "claude",
+                                                 "floor":  4
+                                             },
+                                             {
+                                                 "name":  "analista-metricas-retencao",
+                                                 "source":  "opencode",
+                                                 "floor":  4
+                                             },
+                                             {
+                                                 "name":  "analista-produto",
+                                                 "source":  "opencode",
+                                                 "floor":  4
+                                             },
+                                             {
+                                                 "name":  "auditor-prompts",
+                                                 "source":  "opencode",
+                                                 "floor":  4
+                                             },
+                                             {
+                                                 "name":  "auditor-qualidade-entrega",
+                                                 "source":  "opencode",
+                                                 "floor":  4
+                                             },
+                                             {
+                                                 "name":  "automacao-scripts",
+                                                 "source":  "opencode",
+                                                 "floor":  4
+                                             },
+                                             {
+                                                 "name":  "coordenador-fila-tarefas",
+                                                 "source":  "opencode",
+                                                 "floor":  4
+                                             },
+                                             {
+                                                 "name":  "engenheiro-etl",
+                                                 "source":  "opencode",
+                                                 "floor":  4
+                                             },
+                                             {
+                                                 "name":  "escritor-readme",
+                                                 "source":  "opencode",
+                                                 "floor":  4
+                                             },
+                                             {
+                                                 "name":  "especialista-cache",
+                                                 "source":  "opencode",
+                                                 "floor":  4
+                                             },
+                                             {
+                                                 "name":  "especialista-logs",
+                                                 "source":  "opencode",
+                                                 "floor":  4
+                                             },
+                                             {
+                                                 "name":  "guardiao-economia-tokens",
+                                                 "source":  "opencode",
+                                                 "floor":  4
+                                             },
+                                             {
+                                                 "name":  "inteligencia-precos",
+                                                 "source":  "opencode",
+                                                 "floor":  4
+                                             },
+                                             {
+                                                 "name":  "migrador-codigo",
+                                                 "source":  "opencode",
+                                                 "floor":  4
+                                             },
+                                             {
+                                                 "name":  "roteirista-novelinha-episodios",
+                                                 "source":  "opencode",
+                                                 "floor":  4
+                                             }
+                                         ],
+                              "skills":  [
+                                             {
+                                                 "name":  "ads",
+                                                 "source":  "skill",
+                                                 "floor":  4
+                                             },
+                                             {
+                                                 "name":  "ai-seo",
+                                                 "source":  "skill",
+                                                 "floor":  4
+                                             },
+                                             {
+                                                 "name":  "aso",
+                                                 "source":  "skill",
+                                                 "floor":  4
+                                             },
+                                             {
+                                                 "name":  "brainstorming",
+                                                 "source":  "skill",
+                                                 "floor":  4
+                                             },
+                                             {
+                                                 "name":  "cold-email",
+                                                 "source":  "skill",
+                                                 "floor":  4
+                                             },
+                                             {
+                                                 "name":  "diagnosing-superpowers",
+                                                 "source":  "skill",
+                                                 "floor":  4
+                                             },
+                                             {
+                                                 "name":  "dispatching-parallel-agents",
+                                                 "source":  "skill",
+                                                 "floor":  4
+                                             },
+                                             {
+                                                 "name":  "novelinha-ia-episodios",
+                                                 "source":  "skill",
+                                                 "floor":  4
+                                             },
+                                             {
+                                                 "name":  "tt-audience-insights",
+                                                 "source":  "skill",
+                                                 "floor":  4
+                                             },
+                                             {
+                                                 "name":  "tt-content-planner",
+                                                 "source":  "skill",
+                                                 "floor":  4
+                                             },
+                                             {
+                                                 "name":  "tt-hook-scripter",
+                                                 "source":  "skill",
+                                                 "floor":  4
+                                             },
+                                             {
+                                                 "name":  "tt-humanizer",
+                                                 "source":  "skill",
+                                                 "floor":  4
+                                             },
+                                             {
+                                                 "name":  "tt-repurposer",
+                                                 "source":  "skill",
+                                                 "floor":  4
+                                             },
+                                             {
+                                                 "name":  "tt-trend-mapper",
+                                                 "source":  "skill",
+                                                 "floor":  4
+                                             },
+                                             {
+                                                 "name":  "using-superpowers",
+                                                 "source":  "skill",
+                                                 "floor":  4
+                                             },
+                                             {
+                                                 "name":  "vox-anthropic",
+                                                 "source":  "skill",
+                                                 "floor":  4
+                                             },
+                                             {
+                                                 "name":  "vox-breakdown",
+                                                 "source":  "skill",
+                                                 "floor":  4
+                                             },
+                                             {
+                                                 "name":  "vox-dan-koe",
+                                                 "source":  "skill",
+                                                 "floor":  4
+                                             },
+                                             {
+                                                 "name":  "vox-graph",
+                                                 "source":  "skill",
+                                                 "floor":  4
+                                             },
+                                             {
+                                                 "name":  "vox-kurzgesagt",
+                                                 "source":  "skill",
+                                                 "floor":  4
+                                             },
+                                             {
+                                                 "name":  "vox-low-poly",
+                                                 "source":  "skill",
+                                                 "floor":  4
+                                             },
+                                             {
+                                                 "name":  "vox-map-route",
+                                                 "source":  "skill",
+                                                 "floor":  4
+                                             },
+                                             {
+                                                 "name":  "vox-minecraft",
+                                                 "source":  "skill",
+                                                 "floor":  4
+                                             },
+                                             {
+                                                 "name":  "vox-ps2",
+                                                 "source":  "skill",
+                                                 "floor":  4
+                                             },
+                                             {
+                                                 "name":  "vox-roblox",
+                                                 "source":  "skill",
+                                                 "floor":  4
+                                             },
+                                             {
+                                                 "name":  "vox-sims",
+                                                 "source":  "skill",
+                                                 "floor":  4
+                                             },
+                                             {
+                                                 "name":  "vox-vox",
+                                                 "source":  "skill",
+                                                 "floor":  4
+                                             },
+                                             {
+                                                 "name":  "vox-zach-3d-films",
+                                                 "source":  "skill",
+                                                 "floor":  4
+                                             },
+                                             {
+                                                 "name":  "vox-zach-d-films",
+                                                 "source":  "skill",
+                                                 "floor":  4
+                                             }
+                                         ]
+                          }
+                }
+}
